@@ -1,0 +1,16 @@
+# Build artifacts
+/bin/
+/build/
+*.o
+*.obj
+*.exe
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Misc test output
+out.txt
